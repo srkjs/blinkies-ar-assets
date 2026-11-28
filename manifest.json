@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "mode": "all-in-one",
-  "updatedAt": "2026-11-28T10:58:07.411Z",
+  "updatedAt": "2026-11-28T10:59:30.089Z",
   "targetsMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/targets.mind",
   "targets": [
     {
@@ -156,6 +156,27 @@
       },
       "createdAt": "2026-11-28T10:58:07.411Z",
       "updatedAt": "2026-11-28T10:58:07.411Z"
+    },
+    {
+      "id": "1000175860",
+      "name": "1000175860",
+      "description": "",
+      "targetIndex": 6,
+      "type": "video",
+      "baseImageUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000175860/base.png",
+      "height": 1.3228536880290205,
+      "media": {
+        "videoUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000175860/video.mp4",
+        "width": 1,
+        "height": 1.261111111111111,
+        "aspectRatio": 1.261111111111111,
+        "scale": 1,
+        "posX": 0,
+        "posY": 0,
+        "rotation": 0
+      },
+      "createdAt": "2026-11-28T10:59:30.089Z",
+      "updatedAt": "2026-11-28T10:59:30.089Z"
     }
   ]
 }

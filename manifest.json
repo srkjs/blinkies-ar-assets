@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "mode": "all-in-one",
-  "updatedAt": "2026-11-28T11:07:49.153Z",
+  "mode": "cloud-recognition",
+  "updatedAt": "2026-12-03T12:25:57.815Z",
   "targetsMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/targets.mind",
   "targets": [
     {
@@ -23,7 +23,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-11T11:24:16.567Z",
-      "updatedAt": "2026-11-11T11:24:16.569Z"
+      "updatedAt": "2026-11-11T11:24:16.569Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000172029/target-2705f87bc3afd93bcb0c22f5.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000168814",
@@ -71,7 +73,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-11T07:54:22.619Z",
-      "updatedAt": "2026-11-11T07:54:22.619Z"
+      "updatedAt": "2026-11-11T07:54:22.619Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000168814/target-bea1e9e7066eb0911470612b.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000168320",
@@ -92,7 +96,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-11T07:58:45.678Z",
-      "updatedAt": "2026-11-11T07:58:45.686Z"
+      "updatedAt": "2026-11-11T07:58:45.686Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000168320/target-7d800b551e00a7a6a8eb933b.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000174566",
@@ -113,7 +119,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-28T11:03:09.787Z",
-      "updatedAt": "2026-11-28T11:03:09.793Z"
+      "updatedAt": "2026-11-28T11:03:09.793Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000174566/target-609ba9699aebcfa85ee490cd.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000174538",
@@ -134,7 +142,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-28T10:56:09.153Z",
-      "updatedAt": "2026-11-28T10:56:09.164Z"
+      "updatedAt": "2026-11-28T10:56:09.164Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000174538/target-858f0233ad2cee8b065af4f7.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000175868",
@@ -155,7 +165,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-28T10:58:07.411Z",
-      "updatedAt": "2026-11-28T10:58:07.411Z"
+      "updatedAt": "2026-11-28T10:58:07.411Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000175868/target-80a33f98933d9d861e77ff82.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000175860",
@@ -176,7 +188,9 @@
         "rotation": 0
       },
       "createdAt": "2026-11-28T10:59:30.089Z",
-      "updatedAt": "2026-11-28T10:59:30.089Z"
+      "updatedAt": "2026-11-28T10:59:30.089Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000175860/target-39d58c70ced56b46b8654aad.mind",
+      "localTargetIndex": 0
     },
     {
       "id": "1000175861",
@@ -197,7 +211,13 @@
         "rotation": 0
       },
       "createdAt": "2026-11-28T11:07:49.153Z",
-      "updatedAt": "2026-11-28T11:07:49.153Z"
+      "updatedAt": "2026-11-28T11:07:49.153Z",
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000175861/target-5d34434ff32f8d79e5df4ff3.mind",
+      "localTargetIndex": 0
     }
-  ]
+  ],
+  "trackingMode": "per-design",
+  "recognition": {
+    "url": "/api/recognition/recognize"
+  }
 }

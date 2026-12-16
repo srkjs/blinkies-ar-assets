@@ -10,15 +10,34 @@ concurrency:
   group: scanner-recognition-build
   cancel-in-progress: false
 jobs:
-  trigger:
+  trigger-alpha:
+    name: Rebuild alpha scanner
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger the configured Netlify scanner build
+      - name: Trigger the alpha Netlify scanner build
         env:
-          BUILD_HOOK: ${{ secrets.NETLIFY_SCANNER_BUILD_HOOK }}
+          BUILD_HOOK: ${{ secrets.NETLIFY_SCANNER_ALPHA_BUILD_HOOK }}
         run: |
           if [ -z "$BUILD_HOOK" ]; then
-            echo '::error::NETLIFY_SCANNER_BUILD_HOOK is missing. Assets are saved, but new designs cannot be recognized until the scanner is rebuilt. Configure the scanner build hook or redeploy manually.'
+            echo '::error::NETLIFY_SCANNER_ALPHA_BUILD_HOOK is missing. Configure the alpha scanner build hook or redeploy alpha manually.'
+            exit 1
+          fi
+          case "$BUILD_HOOK" in
+            https://api.netlify.com/build_hooks/*) ;;
+            *) echo 'Expected a Netlify build hook URL'; exit 1 ;;
+          esac
+          curl --fail --silent --show-error --retry 2 --connect-timeout 10 --max-time 30 \
+            --request POST --output /dev/null "$BUILD_HOOK"
+  trigger-production:
+    name: Rebuild production scanner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the production Netlify scanner build
+        env:
+          BUILD_HOOK: ${{ secrets.NETLIFY_SCANNER_PROD_BUILD_HOOK }}
+        run: |
+          if [ -z "$BUILD_HOOK" ]; then
+            echo '::error::NETLIFY_SCANNER_PROD_BUILD_HOOK is missing. Configure the production scanner build hook or redeploy production manually.'
             exit 1
           fi
           case "$BUILD_HOOK" in

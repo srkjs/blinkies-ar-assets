@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "mode": "cloud-recognition",
-  "updatedAt": "2026-12-03T12:25:57.815Z",
+  "updatedAt": "2026-12-16T04:44:57.248Z",
   "targetsMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/targets.mind",
   "targets": [
     {
@@ -214,6 +214,29 @@
       "updatedAt": "2026-11-28T11:07:49.153Z",
       "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000175861/target-5d34434ff32f8d79e5df4ff3.mind",
       "localTargetIndex": 0
+    },
+    {
+      "targetMindUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000179005/target-5ea60742-48d8-4878-9fb5-8ec9ae3be1bf.mind",
+      "localTargetIndex": 0,
+      "id": "1000179005",
+      "name": "1000179005",
+      "description": "",
+      "targetIndex": 8,
+      "type": "video",
+      "baseImageUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000179005/base.jpg",
+      "height": 1.272099447513812,
+      "media": {
+        "videoUrl": "https://raw.githubusercontent.com/srkjs/blinkies-ar-assets/main/experiences/1000179005/video.mp4",
+        "width": 1,
+        "height": 0.5626959247648903,
+        "aspectRatio": 0.5626959247648903,
+        "scale": 1,
+        "posX": 0,
+        "posY": 0,
+        "rotation": 0
+      },
+      "createdAt": "2026-12-16T04:44:57.247Z",
+      "updatedAt": "2026-12-16T04:44:57.248Z"
     }
   ],
   "trackingMode": "per-design",

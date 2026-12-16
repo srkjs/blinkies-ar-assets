@@ -1,0 +1,29 @@
+name: Rebuild scanner recognition snapshot
+on:
+  push:
+    branches: [main]
+    paths: [manifest.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: scanner-recognition-build
+  cancel-in-progress: false
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the configured Netlify scanner build
+        env:
+          BUILD_HOOK: ${{ secrets.NETLIFY_SCANNER_BUILD_HOOK }}
+        run: |
+          if [ -z "$BUILD_HOOK" ]; then
+            echo '::error::NETLIFY_SCANNER_BUILD_HOOK is missing. Assets are saved, but new designs cannot be recognized until the scanner is rebuilt. Configure the scanner build hook or redeploy manually.'
+            exit 1
+          fi
+          case "$BUILD_HOOK" in
+            https://api.netlify.com/build_hooks/*) ;;
+            *) echo 'Expected a Netlify build hook URL'; exit 1 ;;
+          esac
+          curl --fail --silent --show-error --retry 2 --connect-timeout 10 --max-time 30 \
+            --request POST --output /dev/null "$BUILD_HOOK"
